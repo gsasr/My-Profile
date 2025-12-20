@@ -29,7 +29,6 @@ I bring years of experience in **people management, organizational culture, and 
 ![GitHub](https://img.shields.io/badge/Platform-GitHub-068297?style=for-the-badge&logo=github&logoColor=white)  
 ![HR](https://img.shields.io/badge/Expertise-Human%20Resources-F27800?style=for-the-badge&logo=people&logoColor=white)
 
-
 ---
 
 ## 📂 Repository Structure  
@@ -41,6 +40,25 @@ Documentation of my learning journey, reflections, and resources.
 
 ![HR-Tech](https://img.shields.io/badge/Folder-HR--Tech-F27800?style=for-the-badge&logo=people&logoColor=white)  
 Ideas and prototypes exploring how technology can enhance HR practices.  
+
+---
+
+## 🗺️ Learning Roadmap  
+
+### 📌 Current Stage  
+- ✅ Python Basics (syntax, data structures, automation scripts)  
+- ✅ GitHub Workflows (repositories, commits, branches, pull requests)  
+- 🔄 Data Analytics Foundations (cleaning, visualization, HR metrics)  
+
+### 🎯 Next Steps  
+- 📖 JavaScript Fundamentals (DOM, events, interactive dashboards)  
+- 🤖 GenAI Exploration (prompt engineering, HR use cases, automation)  
+- 📊 Advanced HR-Tech Projects (predictive analytics, employee experience tools)  
+
+### 🌟 Future Goals  
+- 🧠 Build HR-Tech prototypes integrating **AI + Data**  
+- 🌐 Share open-source HR insights and tools  
+- 🎓 Contribute to projects that merge **human potential** with **digital innovation**
 
 ---
 
@@ -56,6 +74,6 @@ Ideas and prototypes exploring how technology can enhance HR practices.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-068297?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielsantarosa/)  
 [![Email](https://img.shields.io/badge/Email-Contact-F27800?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabriel@gabrielsantarosa.com)
 
----
-```
+
+
 
